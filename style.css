@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUNDO */
+body {
+    background-color: #0b7a3b;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+    background-color: #0a3d1c;
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    max-width: 180px;
+}
+
+/* MENU */
+.menu {
+    background-color: #0b7a3b;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.menu ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.menu ul li a:hover {
+    background-color: #095c2d;
+}
+
+/* CAIXAS BRANCAS */
+.section {
+    background-color: #ffffff;
+    color: #333;
+    padding: 45px 30px;
+    max-width: 1150px;
+    margin: 35px auto;
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.18);
+}
+
+.section h2 {
+    color: #0b7a3b;
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* SERVIÇOS COM IMAGEM */
+#servicos {
+    background-image: url("https://jobway.com.br/wp-content/uploads/2023/11/post-5-assistencia-celular-1024x631.webp");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+#servicos::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+    border-radius: 14px;
+    z-index: 1;
+}
+
+#servicos > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* GRID */
+.servicos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.servico {
+    background-color: #fff;
+    color: #333;
+    padding: 25px 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.servico h3 {
+    color: #0b7a3b;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 10px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: #fff;
+    padding: 15px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #0a3d1c;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .menu ul {
+        flex-direction: column;
+    }
+}
